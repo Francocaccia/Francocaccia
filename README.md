@@ -26,14 +26,14 @@ I'm a computer science graduate (University of Lynchburg, minor in mathematics) 
 **SABE** (Aeroparque Internacional Jorge Newbery, Buenos Aires)
 <!--METAR_SABE_START-->
 ```
-METAR SABE 282300Z 06006KT CAVOK 28/17 Q1013 NOSIG
+METAR SABE 290700Z 33005KT CAVOK 25/15 Q1014 NOSIG
 ```
 <!--METAR_SABE_END-->
 
 **KABE** (Lehigh Valley International Airport, Allentown)
 <!--METAR_KABE_START-->
 ```
-METAR KABE 282251Z 23006KT 10SM CLR 04/02 A2973 RMK AO2 SLP070 T00440017 $
+METAR KABE 290651Z 21003KT 10SM CLR 03/M02 A2990 RMK AO2 SLP128 T00331022 $
 ```
 <!--METAR_KABE_END-->
 
