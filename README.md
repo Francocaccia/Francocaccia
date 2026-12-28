@@ -26,7 +26,7 @@ I'm a computer science graduate (University of Lynchburg, minor in mathematics) 
 **SABE** (Aeroparque Internacional Jorge Newbery, Buenos Aires)
 <!--METAR_SABE_START-->
 ```
-METAR SABE 271900Z COR 05007KT 020V090 CAVOK 25/11 Q1017 NOSIG
+METAR SABE 280000Z COR 09010KT 060V120 CAVOK 22/13 Q1017 NOSIG
 ```
 <!--METAR_SABE_END-->
 
